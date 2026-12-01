@@ -27,13 +27,13 @@ def init_supabase_revista() -> Client:
 RUTA_FOTO_EDITOR = "assets/mi_foto.jpg"
 
 TEXTO_DEL_EDITOR = """
-Para la persona más buena del mundo.<br><br>
-Que esta revista te sirva de motivación para seguir adelante.
+Para la chica que me alegra todos los días de la semana.<br><br>
+Que este detalle te ayude tanto como tú me ayudas a mí cada día.
 """
 REGALO_DEL_MES = """
-📖 <b>15€ en un libro a tu elección</b><br><br>
-Para que te duela menos leer algún clásico<br><br>
-Elige el que quieras o te toque en tu planificación (* ￣3)(ε￣ *)✨<br><br>
+📖 <b>15€ para un snuddie o batamanta</b><br><br>
+Para que jubiles ya la bata de star wars jsjs<br><br>
+Elige la que más gustosa y calentita te parezca ☆*: .｡. o(≧▽≦)o .｡.:*☆✨<br><br>
 """
 
 def limpiar_imagenes_duplicadas():
